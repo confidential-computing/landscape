@@ -268,6 +268,11 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/invary
           - item:
+            name: Iridium Satellite LLC
+            homepage_url: https://iridium.com/
+            logo: iridium_satellite_llc.svg
+            description: Iridium Communications is a global satellite communications company that provides reliable voice and data services anywhere on Earth. With a constellation of satellites, Iridium connects people and devices in remote locations and close to home, serving...
+          - item:
             name: JPMorgan Chase Bank, National Association
             homepage_url: https://jpmorganchase.com/
             logo: jpmorgan_chase_bank_national_association.svg
@@ -470,6 +475,10 @@ landscape:
             homepage_url: https://eaglys.co.jp/
             logo: eaglys.svg
             description: EAGLYS Co., Ltd. (EAGLYS) is dedicated to realizing its vision of connecting dormant data in the world, updating society through collective intelligence. The company offers services based on AI technology with a focus on secure computing and data secur...
+          - item:
+            name: KubeTEE AI LTD
+            homepage_url: https://kubetee.ai/
+            logo: kubetee_ai_ltd.svg
           - item:
             name: Mearum
             homepage_url: https://mearum.com/
