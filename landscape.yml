@@ -100,15 +100,6 @@ landscape:
             logo: acompany_co_ltd.svg
             description: Acompany Co., Ltd. specializes in privacy technology and law, offering 'AutoPrivacy' for secure data utilization and maximizing business impact through data collaboration.
           - item:
-            name: Ampere Computing
-            homepage_url: https://amperecomputing.com/
-            logo: ampere_computing.svg
-            description: Ampere is designing the future of hyperscale cloud and edge computing with its 64-bit Arm server processor architecture. Born in and built for the cloud with a modern architecture, Ampere gives customers the freedom to accelerate the delivery of the most memory-intensive applications such as artificial intelligence, big data, machine learning and databases in the cloud. The Ampere eMAG family of products delivers the highest memory throughput and lowest TCO tailored for the emerging growth of cloud computing and next-generation data centers.
-            crunchbase: https://www.crunchbase.com/organization/ampere-computing
-            twitter: https://twitter.com/AmpereComputing
-            extra:
-              linkedin_url: https://www.linkedin.com/company/amperecomp
-          - item:
             name: Anjuna Security, Inc.
             homepage_url: https://anjuna.io/
             logo: anjuna_security_inc.svg
@@ -206,15 +197,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/digicert-inc.
           - item:
-            name: Edgeless Systems
-            homepage_url: https://edgeless.systems/
-            logo: edgeless_systems.svg
-            description: Building super-secure systems.
-            crunchbase: https://www.crunchbase.com/organization/edgeless-systems
-            twitter: https://twitter.com/EdgelessSystems
-            extra:
-              linkedin_url: https://www.linkedin.com/company/edgeless-systems
-          - item:
             name: EQTY Lab
             homepage_url: https://eqtylab.io/
             logo: eqty_lab.svg
@@ -307,14 +289,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/integrity-security-services-llc
           - item:
-            name: Opaque Systems Inc.
-            homepage_url: https://opaque.co/
-            logo: opaque_systems_inc.svg
-            description: 'Secure analytics / machine learning on confidential data in the cloud.   Check out our open source: https://t.co/YGjMHWWDUZ'
-            twitter: https://twitter.com/opaquesys
-            extra:
-              linkedin_url: https://www.linkedin.com/company/opaquesystems
-          - item:
             name: OpenNebula Systems
             homepage_url: https://opennebula.io/
             logo: opennebula_systems.svg
@@ -359,24 +333,6 @@ landscape:
             twitter: https://twitter.com/RedHat
             extra:
               linkedin_url: https://www.linkedin.com/company/red-hat
-          - item:
-            name: Samsung Electronics Co. Ltd.
-            homepage_url: https://samsung.com/
-            logo: samsung_electronics_co_ltd.svg
-            description: Founded in 1938, Samsung Electronics is a South Korean multinational electronics company engaged in consumer electronics, information technology, mobile communications, and device solutions businesses worldwide. The company develops, manufactures, and sells various consumer products, including mobile phones, tablets, televisions, Blu-ray players, and more. The company is headquartered in Suwon-si, South Korea.
-            crunchbase: https://www.crunchbase.com/organization/samsung-electronics
-            twitter: https://twitter.com/Samsung
-            extra:
-              linkedin_url: https://www.linkedin.com/company/samsung-electronics
-          - item:
-            name: SUSE LLC
-            homepage_url: https://suse.com/
-            logo: suse_llc.svg
-            description: SUSE provides businesses with software solutions. Some solutions they offer include data analytics, cloud management, infrastructure facilitation, and more.
-            crunchbase: https://www.crunchbase.com/organization/suse
-            twitter: https://twitter.com/SUSE
-            extra:
-              linkedin_url: https://www.linkedin.com/company/attachmate
           - item:
             name: Tinfoil
             homepage_url: https://tinfoil.sh/
